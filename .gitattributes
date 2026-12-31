@@ -1,0 +1,15 @@
+* text=auto eol=lf
+
+*.bin binary
+*.bmp binary
+*.j2k binary
+*.jp2 binary
+*.jpg binary
+*.onnx binary
+*.pbm binary
+*.pgm binary
+*.png binary
+*.ppm binary
+*.rgb binary
+*.tif binary
+*.webp binary
